@@ -4,7 +4,7 @@ pluginManagement {
     }
 
     plugins {
-        val kotlinVersion = "2.4.10"
+        val kotlinVersion = "2.4.21"
         kotlin("multiplatform") version kotlinVersion
     }
 }
